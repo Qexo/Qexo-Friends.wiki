@@ -66,6 +66,19 @@ title: 我的朋友们 # 可选，这是友链页的标题
 <script>loadQexoFriends("links", "网址", "主题色（带#）")</script>
 
 ```
+
+### Stellar
+作者：Fgaoxing
+
+页面：
+```HTML
+<div id="friend-content" class="friend-content"></div>
+<link rel="stylesheet" href="https://unpkg.com/qexo-friends/friends.css"/>
+<script src="https://unpkg.com/qexo-friends/Stellar/friends.js"></script>
+<script>loadQexoFriends("friend-content", "网址")</script>
+
+```
+
 ## 默认友链申请
 作者：Fgaoxing
 ```HTML
